@@ -13,7 +13,7 @@
     <span class="material-symbols-outlined video-space">add_call</span>
     Join Call
   </button>
-  <button matButton="filled" color="warn" [disabled]="isCallStarted$ | async" (click)="endCall()">
+  <button matButton="filled" color="warn" [disabled]="!(isCallStarted$ | async)" (click)="endCall()">
     <span class="material-symbols-outlined video-space">call_end</span>
     End Call
   </button>
